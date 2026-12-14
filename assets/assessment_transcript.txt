@@ -1,0 +1,44 @@
+$ .venv/bin/python cli.py index
+Index Status   : REUSED existing unchanged index
+PDF SHA-256    : 4375528c04adb94d7a7c8e8f4538303f7438340b176a5b7de6a6b474809741f9
+Total Pages    : 50
+OCR Flagged    : None (all pages readable)
+Total Chunks   : 51
+Embedding Model: all-MiniLM-L6-v2
+ChromaDB Dir   : /Users/subhashkumaryadav/Desktop/GenAi-2/chroma_db
+Collection     : classical_statecraft_explorer
+
+$ .venv/bin/python cli.py verify-reopen
+Reopened persistent ChromaDB without re-embedding PDF.
+Collection     : classical_statecraft_explorer
+Chunk Count    : 51
+PDF SHA-256    : 4375528c04adb94d7a7c8e8f4538303f7438340b176a5b7de6a6b474809741f9
+Embedding Model: all-MiniLM-L6-v2
+Sample Hit     : page_7-8_chunk_0008 (Page 7-8)
+
+$ .venv/bin/python cli.py assess
+=== Q1 ===
+Q: According to the Saptanga theory section of the provided text, what are the seven constituent limbs (Prakritis) of a sovereign state?
+A: According to the Saptanga theory section of the provided text, the seven constituent limbs (Prakritis) of a sovereign state are Swamin (The Sovereign Ruler or King), Amatya (The Council of Ministers and High Officials), Janapada (The Territory and its Settled Population), Durga (The Fortified Capital and Defensive Strongholds), Kosha (The Royal Treasury and Financial Reserves), Danda or Bala (The Standing Army and Coercive Authority), and Mitra (The Steadfast Foreign Ally).
+Sources: page_7-8_chunk_0008
+
+=== Q2 ===
+Q: In which year was the Battle of Plassey fought between the British East India Company and the Nawab of Bengal?
+A: [not found]
+
+=== Q3 ===
+Q: How many categories of envoys (Dutas) are identified in the text according to their level of authority, and what are their designations?
+A: The text identifies three categories of envoys (Dutas) based on their level of authority: Nisrishtarthah, Parimitarthah, and Shasanaharah. Nisrishtarthah are Plenipotentiary Ambassadors, Parimitarthah are Envoy Extraordinary, and Shasanaharah are Royal Messengers or Dispatches.
+Sources: page_18-19_chunk_0019
+
+=== Q4 ===
+Q: What metaphor does Chapter 2 of the provided text use to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects?
+A: Chapter 2 of the provided text uses a metaphor of a tortoise (kurma) drawing its head and limbs entirely inside its protective shell to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from external sense objects.
+Sources: page_35-36_chunk_0037
+
+=== Q5 ===
+Q: Which political coalition won the 2024 Indian General Election?
+A: [not found]
+
+Saved assessment results to assessment_results.json
+Saved portal submission to portal_submission.txt

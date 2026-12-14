@@ -1,0 +1,37 @@
+[
+  {
+    "id": "Q1",
+    "question": "According to the Saptanga theory section of the provided text, what are the seven constituent limbs (Prakritis) of a sovereign state?",
+    "expected_answer": "The seven constituent limbs (Prakritis) are: 1. Swamin (The Sovereign Ruler or King), 2. Amatya (The Council of Ministers and High Officials), 3. Janapada (The Territory and its Settled Population), 4. Durga (The Fortified Capital and Defensive Strongholds), 5. Kosha (The Royal Treasury and Financial Reserves), 6. Danda or Bala (The Standing Army and Coercive Authority), and 7. Mitra (The Steadfast Foreign Ally).",
+    "expected_pages": [8],
+    "in_document": true
+  },
+  {
+    "id": "Q2",
+    "question": "In which year was the Battle of Plassey fought between the British East India Company and the Nawab of Bengal?",
+    "expected_answer": "[not found]",
+    "expected_pages": [],
+    "in_document": false
+  },
+  {
+    "id": "Q3",
+    "question": "How many categories of envoys (Dutas) are identified in the text according to their level of authority, and what are their designations?",
+    "expected_answer": "Three distinct categories: 1. Nisrishtarthah (Plenipotentiary Ambassador with full ministerial qualifications and discretionary authority to negotiate treaties), 2. Parimitarthah (Envoy Extraordinary entrusted with a strictly limited, predefined mission), and 3. Shasanaharah (Royal Messenger or Bearer of Dispatches authorized only to deliver written decrees).",
+    "expected_pages": [19],
+    "in_document": true
+  },
+  {
+    "id": "Q4",
+    "question": "What metaphor does Chapter 2 of the provided text use to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects?",
+    "expected_answer": "A tortoise (kurma) drawing its head and limbs entirely inside its protective shell.",
+    "expected_pages": [36],
+    "in_document": true
+  },
+  {
+    "id": "Q5",
+    "question": "Which political coalition won the 2024 Indian General Election?",
+    "expected_answer": "[not found]",
+    "expected_pages": [],
+    "in_document": false
+  }
+]

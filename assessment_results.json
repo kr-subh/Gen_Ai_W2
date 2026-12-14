@@ -1,0 +1,48 @@
+[
+  {
+    "id": "Q1",
+    "question": "According to the Saptanga theory section of the provided text, what are the seven constituent limbs (Prakritis) of a sovereign state?",
+    "result": {
+      "answer": "According to the Saptanga theory section of the provided text, the seven constituent limbs (Prakritis) of a sovereign state are Swamin (The Sovereign Ruler or King), Amatya (The Council of Ministers and High Officials), Janapada (The Territory and its Settled Population), Durga (The Fortified Capital and Defensive Strongholds), Kosha (The Royal Treasury and Financial Reserves), Danda or Bala (The Standing Army and Coercive Authority), and Mitra (The Steadfast Foreign Ally).",
+      "sources": [
+        "page_7-8_chunk_0008"
+      ]
+    }
+  },
+  {
+    "id": "Q2",
+    "question": "In which year was the Battle of Plassey fought between the British East India Company and the Nawab of Bengal?",
+    "result": {
+      "answer": "[not found]",
+      "sources": []
+    }
+  },
+  {
+    "id": "Q3",
+    "question": "How many categories of envoys (Dutas) are identified in the text according to their level of authority, and what are their designations?",
+    "result": {
+      "answer": "The text identifies three categories of envoys (Dutas) based on their level of authority: Nisrishtarthah, Parimitarthah, and Shasanaharah. Nisrishtarthah are Plenipotentiary Ambassadors, Parimitarthah are Envoy Extraordinary, and Shasanaharah are Royal Messengers or Dispatches.",
+      "sources": [
+        "page_18-19_chunk_0019"
+      ]
+    }
+  },
+  {
+    "id": "Q4",
+    "question": "What metaphor does Chapter 2 of the provided text use to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects?",
+    "result": {
+      "answer": "Chapter 2 of the provided text uses a metaphor of a tortoise (kurma) drawing its head and limbs entirely inside its protective shell to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from external sense objects.",
+      "sources": [
+        "page_35-36_chunk_0037"
+      ]
+    }
+  },
+  {
+    "id": "Q5",
+    "question": "Which political coalition won the 2024 Indian General Election?",
+    "result": {
+      "answer": "[not found]",
+      "sources": []
+    }
+  }
+]
